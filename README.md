@@ -14,7 +14,7 @@ You need Python 3, ffmpeg with libx264 and a Unix shell.
 
 ```sh
 pip install -r requirements.txt
-./build.sh
+sh build.sh
 ```
 
 The results land in `build/`:
