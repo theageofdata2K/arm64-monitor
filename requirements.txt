@@ -1,0 +1,6 @@
+unicorn==2.1.4
+capstone==5.0.9
+ziglang==0.17.1
+numpy
+scipy
+opencv-python-headless
